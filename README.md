@@ -7,6 +7,11 @@
 ![Gemini AI]
 ![TailwindCSS]
 
+Note Regarding API Key & Live Deployment:
+During the development of this project, the Google Gemini API key was automatically revoked by Google's security policy after being detected in the public GitHub repository. As a result, the AI analysis feature cannot be demonstrated directly through the repository. To overcome this limitation, the application has been fully deployed on Netlify, where the API key is securely stored as an environment variable. The live version of the application can be accessed and tested at:
+https://splendid-crostata-8b041c.netlify.app
+
+
 > AI-Powered Nutrition Analysis Dashboard with Supabase and Gemini Flash AI.
 
 NutriVision is an intelligent, multilingual web application designed to help users track their meals and analyze nutritional content effortlessly. By leveraging Google's Gemini Flash AI, the app can process images of meals to identify ingredients, estimate weights, and calculate detailed macronutrients. Built with a modern React stack and backed by Supabase for secure data persistence, NutriVision offers a seamless, personalized dashboard for monitoring dietary progress across English, Arabic, and French.
