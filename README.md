@@ -69,7 +69,7 @@ NVN/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <git clone https://github.com/Lassalihamza/nutrivision.git>
 cd NVN
 ```
 
