@@ -1,0 +1,13 @@
+{
+  "name": "NutriVision",
+  "description": "AI-Powered Nutrition Analysis Dashboard with Supabase and Gemini Flash AI. Track meals, analyze nutrition from images, and monitor progress across English, Arabic, and French.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Image Analysis",
+    "Nutrition Tracking",
+    "Multilingual Support",
+    "Secure SQL Backend"
+  ]
+}

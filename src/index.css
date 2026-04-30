@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-linen: #F5F0E8;
+  --color-primary-green: #2D6A4F;
+  --color-accent-green: #40916C;
+  --color-zinc-50: #FAFAFA;
+}
+
+@layer base {
+  :root {
+    --bg-main: #F5F0E8;
+    --text-main: #09090b;
+    --card-bg: #ffffff;
+    --card-border: rgba(0, 0, 0, 0.05);
+    --nav-bg: rgba(255, 255, 255, 0.7);
+  }
+
+  .dark {
+    --bg-main: #18181B;
+    --text-main: #ffffff;
+    --card-bg: #27272A;
+    --card-border: rgba(255, 255, 255, 0.1);
+    --nav-bg: rgba(24, 24, 27, 0.8);
+  }
+
+  body {
+    @apply bg-[var(--bg-main)] text-[var(--text-main)] font-sans antialiased transition-colors duration-300 ease-in-out;
+  }
+}
+
+@layer components {
+  .premium-card {
+    @apply bg-[var(--card-bg)] rounded-[24px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-[var(--card-border)] p-6 transition-all duration-300;
+  }
+  
+  .premium-card:hover {
+    @apply -translate-y-1 shadow-[0_20px_40px_rgb(0,0,0,0.08)];
+  }
+
+  .accent-btn {
+    @apply bg-primary-green hover:bg-primary-green/95 text-white font-semibold py-3 px-8 rounded-full transition-all active:scale-[0.98] shadow-lg shadow-primary-green/20;
+  }
+
+  .glass-nav {
+    @apply backdrop-blur-md bg-[var(--nav-bg)] border-b border-[var(--card-border)] sticky top-0 z-50 transition-colors duration-300;
+  }
+
+  .circular-ring {
+    @apply relative flex items-center justify-center;
+  }
+}
