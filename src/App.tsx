@@ -77,7 +77,7 @@ const AppContent: React.FC = () => {
         
         <footer className="p-10 flex flex-col items-center justify-center gap-2 border-t border-black/5 bg-white shadow-sm">
           <div className="flex items-center gap-2 text-zinc-400 text-[13px] font-medium">
-            Crafted with <Heart className="h-4 w-4 text-red-400 fill-current" /> by LASSALI HAMZA
+            Crafted with <Heart className="h-4 w-4 text-red-400 fill-current" /> by G10
           </div>
           <p className="text-[10px] text-zinc-300 uppercase tracking-widest font-bold">© 2026 NutriVision AI</p>
         </footer>

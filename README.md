@@ -1,5 +1,5 @@
 # 🥗 NutriVision
-              -{ This project was fully rebuilt from scratch by Lassali Hamza using multiple AI-assisted development tools, following critical issues with the original implementation that rendered it non-functional. }-
+              -{ This project was fully rebuilt from scratch by Lassali Hamza and Bessissa Farid using multiple AI-assisted development tools, following critical issues with the original implementation that rendered it non-functional. }-
 ![MIT License]
 ![React]
 ![Vite]
